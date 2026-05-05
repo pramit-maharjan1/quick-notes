@@ -1,0 +1,38 @@
+.all-container {
+    padding: 20px;
+    font-family: Arial;
+  }
+  
+  h1 {
+    text-align: center;
+  }
+  
+  .notes-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+  
+  .note-card {
+    width: 200px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f9f9f9;
+    transition: 0.2s;
+  }
+  
+  .note-card:hover {
+    transform: scale(1.03);
+    background: white;
+  }
+
+  .search-box {
+    display: block;
+    margin: 10px auto 20px auto;
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
